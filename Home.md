@@ -11,3 +11,12 @@ InvSys is the inventory management system which is designed for Department Inven
 [Anandi Karunaratne](https://github.com/AnandiKarunaratne)
 
 [Devin Gallage](https://github.com/Kulanjith)
+
+
+
+***
+
+## Content
+[1. Introduction](https://github.com/knztnt/InvSys/wiki/Introduction)
+
+[2. Resources](https://github.com/knztnt/InvSys/wiki/Resources)
